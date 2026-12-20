@@ -6,7 +6,7 @@
     <summary>Browser-based RDP client integrated into Nextcloud</summary>
     <description>Connect to Windows and Linux desktops via RDP directly in your browser. Connections are stored securely with encrypted credentials.</description>
     <version>1.0.0</version>
-    <licence>gpl</licence>
+    <licence>agpl</licence>
     <author mail="mail@markus-begerow.de">Markus Begerow</author>
     <namespace>WebRdp</namespace>
     <category>tools</category>
