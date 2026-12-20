@@ -2,11 +2,11 @@
     "name": "nextcloud/web-rdp",
     "description": "Browser-based RDP client for Nextcloud",
     "type": "nextcloud-app",
-    "license": "GPL-3.0",
+    "license": "AGPL-3.0-only",
     "authors": [
         {
             "name": "Markus Begerow",
-            "email": "kontakt@begerow-beratung.de"
+            "email": "mail@markus-begerow.de"
         }
     ],
     "require": {
