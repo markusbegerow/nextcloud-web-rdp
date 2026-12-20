@@ -1,6 +1,7 @@
 {
     "name": "web-rdp",
     "version": "1.0.0",
+    "license": "AGPL-3.0-only",
     "description": "Browser-based RDP client for Nextcloud",
     "scripts": {
         "dev": "NODE_ENV=development webpack --config webpack.config.js --watch",
