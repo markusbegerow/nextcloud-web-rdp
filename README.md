@@ -292,7 +292,7 @@ Target machine (Windows Remote Desktop / any RDP server)
 
 ## License
 
-[GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html) © [Markus Begerow](https://markus-begerow.de/linktree)
+[AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) © [Markus Begerow](https://markus-begerow.de/linktree)
 
 ---
 
